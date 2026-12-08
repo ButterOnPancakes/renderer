@@ -45,3 +45,4 @@ minifb/*.a
 *.userosscache
 *.sln
 *.vcxproj*
+assets
